@@ -8,5 +8,6 @@ public class strings {
         String b=new String(s);
         String d=a.concat(b);
         System.out.println(d);
+        sc.close();
     }
 }

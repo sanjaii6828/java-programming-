@@ -1,8 +1,14 @@
-public class areaofrectangle{
-    public static void main(String[] args) {
-        float len= 10.2f;
-        float brea= 20.6f;
+import java.util.Scanner;
+public class areaofrectangle {
+    static double rec(float len, float brea) {
         double areaofrec = len * brea;
-        System.out.println(areaofrec);
+        return areaofrec;
+    }
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        float len = sc.nextInt();
+        float brea = sc.nextInt();
+        System.out.println(rec(len, brea));
+        sc.close();
     }
 }
